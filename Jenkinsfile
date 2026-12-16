@@ -17,7 +17,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git url: 'TWOJ_ADRES_REPO_APP_PYTHON', branch: 'main'
+                git url: 'https://github.com/kp718/app-python.git', branch: 'main'
             }
         }
         stage('Budowanie obrazu') {
